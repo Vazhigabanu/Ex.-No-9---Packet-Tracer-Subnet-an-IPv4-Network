@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 02/12/2026
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -20,7 +20,9 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
+
+<img width="1917" height="1135" alt="Screenshot 2026-12-08 205109" src="https://github.com/user-attachments/assets/60349b6c-aecf-4c19-8e1f-2c29624b9b0d" />
+
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -93,9 +95,19 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
+<img width="1917" height="1138" alt="Screenshot 2026-12-08 205141" src="https://github.com/user-attachments/assets/774f9912-2b27-49e8-959f-e0f7da6852a4" />
+
 •	show ip interface brief on CustomerRouter<br>
+
+<img width="960" height="1101" alt="Screenshot 2026-12-08 205022" src="https://github.com/user-attachments/assets/53d2e620-7b75-4bc9-810a-2d5b50f9f98a" />
+
+
 •	show ip route<br>
+<img width="945" height="1111" alt="Screenshot 2026-12-08 205043" src="https://github.com/user-attachments/assets/8716e1c4-8672-40e6-adbc-03b18ae0af70" />
+
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+<img width="951" height="1023" alt="Screenshot 2026-12-08 204937" src="https://github.com/user-attachments/assets/8108b2bb-cf80-4d9d-a55b-9e2ba4584fac" />
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
